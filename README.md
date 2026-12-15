@@ -56,7 +56,7 @@ class QuantResearcherDeveloper:
 | Metric | Result | Why it matters |
 |--------|--------|----------------|
 | **ICIR** | **0.12** | Built an alpha with ICIR **0.12** — exceptional signal quality in cross-sectional research (stable predictive edge, not a one-off IC spike) |
-| **Trexquant Alpha Competition** | **8th overall · 6th out-of-sample** | Among 500 handpicked candidates from across the IITs; 27 alphas submitted, top IR **1.2**, correlation **<0.5** with the competition pool, and **31.4%** VWAP IR improvement |
+| **Trexquant Alpha Competition** | **8th overall · 6th out-of-sample** | Among 500 handpicked candidates from across the IITs; 27 alphas submitted, highest IR **0.12**, correlation **<0.5** with the competition pool, and **31.4%** VWAP IR improvement |
 
 ---
 
@@ -76,7 +76,7 @@ class QuantResearcherDeveloper:
 
 | Project | What it is |
 |---------|------------|
-| [**Trexquant Alpha Competition**](https://github.com/vibhuvankrishna/Trexquant_Competition_Results) | US equity market-neutral alpha research · **8th overall / 6th OOS** among 500 candidates · 27 alphas · top IR **1.2** · VWAP IR **+31.4%** |
+| [**Trexquant Alpha Competition**](https://github.com/vibhuvankrishna/Trexquant_Competition_Results) | US equity market-neutral alpha research · **8th overall / 6th OOS** among 500 candidates · 27 alphas · highest IR **0.12** · VWAP IR **+31.4%** |
 | [**AlphaForge**](https://github.com/vibhuvankrishna/AlphaForge) | Cross-sectional equity QR · Rank IC ≈ 0.021 (OLS) · survivorship-safe 2010 universe |
 | [**Alpha Assembly Line**](https://github.com/vibhuvankrishna/Alpha-Assembly-line) | Agentic strategy research · OOS Sharpe 1.2 / Sortino 2.6 |
 | [**Paper trading engine**](https://github.com/vibhuvankrishna/paper_trading_engine) | Nifty / Bank Nifty options execution stack + simulator |
